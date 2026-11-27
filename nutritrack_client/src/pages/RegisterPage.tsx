@@ -72,19 +72,19 @@ export const RegisterPage = () => {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="space-y-2">
                 <Label htmlFor="fullName">Full Name</Label>
-                <Input id="fullName" required value={formData.fullName} onChange={(e) => updateField('fullName', e.target.value)} />
+                <Input id="fullName" placeholder="munezero jesse" required value={formData.fullName} onChange={(e) => updateField('fullName', e.target.value)} />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email Address</Label>
-                <Input id="email" type="email" required value={formData.email} onChange={(e) => updateField('email', e.target.value)} />
+                <Input id="email" type="email" placeholder="munezero.jesse@any.com" required value={formData.email} onChange={(e) => updateField('email', e.target.value)} />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="phone">Phone Number</Label>
-                <Input id="phone" required value={formData.phone} onChange={(e) => updateField('phone', e.target.value)} placeholder="+250700000000" />
+                <Input id="phone" placeholder="+250783043968" required value={formData.phone} onChange={(e) => updateField('phone', e.target.value)} />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="password">Password</Label>
-                <PasswordInput id="password" required minLength={6} value={formData.password} onChange={(e) => updateField('password', e.target.value)} />
+                <PasswordInput id="password" placeholder="••••••••" required minLength={6} value={formData.password} onChange={(e) => updateField('password', e.target.value)} />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="role">Role</Label>

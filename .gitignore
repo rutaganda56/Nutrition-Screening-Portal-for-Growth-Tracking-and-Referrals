@@ -46,3 +46,4 @@ nutritrack-api/apache-maven-3.9.6/
 nutritrack-api/maven.zip
 scratch_db.js
 temp_diff.txt
+local.env

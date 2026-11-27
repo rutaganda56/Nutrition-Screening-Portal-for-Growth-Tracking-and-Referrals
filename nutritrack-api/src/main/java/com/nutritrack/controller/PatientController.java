@@ -28,7 +28,14 @@ public class PatientController {
                                               @RequestParam Long registeredBy) {
         return patientService.registerPatient(dto, registeredBy);
     }
-
+    @PostMapping("/bulk")
+    @ResponseStatus(HttpStatus.CREATED)
+    public List<PatientResponseDto> registerMany(@Valid @RequestBody List<@Valid PatientDto> dtos,
+                                             @RequestParam Long registeredBy) {
+    return dtos.stream()
+            .map(d -> patientService.registerPatient(d, registeredBy))
+            .toList();
+}
     @GetMapping
     public List<PatientResponseDto> getAllPatients(@RequestParam(required = false) Long facilityId) {
         return patientService.getAllPatients(facilityId);
